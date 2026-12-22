@@ -1,0 +1,215 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-a10webk3wFQauHHAHfe/lFvK0QkwL0ubr7JNrCSRct0='; style-src 'sha256-GRnFgEEVM+1nKvB1oahCeOz9/zI0FlgPmlJMnNAaKUQ='; base-uri 'none'; form-action 'none'; img-src data:">
+<meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer">
+<meta name="description" content="За пять часов побываем в Шаакене, увидим кирху XIV века, заглянем на сыроварню и пройдёмся по Зеленоградску. Что вам интереснее всего?"><title>Демонстрация · Александра Вишняускене — Из замка к морю</title><style>*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);--pad:max(5.5vw,(100vw - 1460px)/2);--edge:color-mix(in srgb,var(--ink) 24%,transparent);--muted:color-mix(in srgb,var(--ink) 82%,var(--bg));--btn:white;font:17px/1.5 "Segoe UI",sans-serif}
+.sergey{--bg:#101e2b;--ink:#ffefdb;--accent:#ffab7b;--btn:#172231;--font:Bahnschrift,sans-serif}
+.zhanna{--bg:#edf7f6;--ink:#073c51;--accent:#9e3b24;--font:Constantia,Georgia,serif}
+.inga{--bg:#f6ecd5;--ink:#422e23;--accent:#863b25;--font:Georgia,serif}
+.alexandra{--bg:#143f34;--ink:#f9edc9;--accent:#f4c578;--btn:#12372a;--font:Constantia,Georgia,serif}
+.olga{--bg:#ffebac;--ink:#292638;--accent:#95371e;--font:"Trebuchet MS",sans-serif;font-family:var(--font)}
+.natalia{--bg:#eef1fa;--ink:#172e58;--accent:#193e9e;--font:"Segoe UI",sans-serif}
+.izba{--bg:#fff7df;--ink:#213e34;--accent:#942b1b;--font:Georgia,serif}
+header,.row,.tabs,.send,nav,header span{display:flex;align-items:center}
+header{margin:0 var(--pad);min-height:88px;gap:40px;font-size:16px}
+header span{font:400 24px/1.12 var(--font);gap:12px;margin-right:auto}
+header svg{width:36px;height:36px;color:var(--accent);flex-shrink:0}
+nav{gap:36px}
+a{display:flex;align-items:center;color:inherit;text-decoration:none;min-height:44px;width:fit-content;max-width:100%}
+a:hover,summary:hover{text-decoration:underline;text-underline-offset:5px;color:var(--accent)}
+header>a{border-bottom:1px solid}
+h1,h2,p{margin:0}
+h1,h2{font:400 1.04em/1.04 var(--font);letter-spacing:-.036em}
+h1{font-size:clamp(54px,6.1vw,104px);text-wrap:balance}
+h2{font-size:clamp(32px,3.8vw,60px)}
+.scene{display:grid;grid-template-columns:46% 50%;grid-template-areas:"lead art" "controls art";align-content:center;justify-content:space-between;margin:0 var(--pad);padding:36px 0;min-height:min(820px,calc(100svh - 160px))}
+.lead{grid-area:lead;align-self:end}
+.lead p{font-size:clamp(18px,1.35vw,22px);max-width:49ch;margin:20px 0 0;color:var(--muted);text-wrap:pretty}
+#art{grid-area:art;align-self:center}
+#art svg{width:100%;display:block}
+.layer{opacity:0;transition:opacity .2s ease}
+[data-state="0"] .l0,[data-state="1"] .l1,[data-state="2"] .l2{opacity:1}
+.select{grid-area:controls;align-self:start;margin-top:28px}
+.tabs{grid-area:tabs;gap:8px;flex-wrap:wrap;scroll-margin-top:160px}
+button,a,summary,select{cursor:pointer;outline-offset:3px}
+:focus-visible{outline:3px solid var(--ink)}
+button,select{min-height:48px;color:inherit;background:var(--bg);border:1px solid var(--edge);font:inherit;border-radius:8px;padding:8px 16px}
+button{transition:background-color .16s ease,color .16s ease}
+button:hover{background:var(--edge)}
+button[aria-pressed=true]{color:var(--bg);background:var(--ink)}
+.response{grid-area:response}
+.row{gap:8px 16px;justify-content:space-between;flex-wrap:wrap}
+#name{font-size:clamp(25px,2.1vw,34px);line-height:1.15}
+#meta{font-size:16px;color:var(--accent);font-variant-numeric:tabular-nums}
+#answer{margin:24px 0}
+#copy{margin-top:8px;min-height:3em;max-width:58ch;color:var(--muted)}
+label{display:flex;align-items:center;gap:16px;justify-content:space-between;font-size:16px}
+select{max-width:76%;min-width:50%;padding:8px 12px}
+.send{gap:16px;margin-top:24px}
+#ask{font-weight:500;min-height:52px;color:var(--btn);background:var(--accent);padding:12px 24px;border-radius:8px;text-align:center;justify-content:center}
+#ask:hover{background:var(--ink);color:var(--bg);text-decoration:none}
+small,.fine{font:14px/1.5 "Segoe UI",sans-serif;color:var(--muted)}
+.send small{max-width:152px}
+.fine{margin:0 var(--pad) 36px;text-align:right}
+#visit,footer{margin:0 var(--pad);display:grid;grid-template-columns:40% 1fr;gap:40px;padding:72px 0;border-top:1px solid var(--edge)}
+#visit h2,footer h2{text-wrap:balance}
+details{border-bottom:1px solid var(--edge)}
+summary{list-style:none;padding:16px 0;display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:20px}
+summary:after{content:"+";font:28px/1 Arial}
+details[open] summary:after{content:"−"}
+details p{max-width:54ch;margin:0 0 20px}
+footer small{grid-column:1/-1}
+footer p{margin-top:16px}
+footer a{font-size:clamp(20px,2vw,32px);overflow-wrap:anywhere}
+.sergey .tabs,.inga .tabs,.alexandra .tabs{gap:20px;border-bottom:1px solid var(--edge)}
+.sergey button,.inga button,.alexandra button{border:0;border-bottom:3px solid transparent;border-radius:0;padding:8px 0}
+.sergey [aria-pressed=true],.inga [aria-pressed=true],.alexandra [aria-pressed=true]{background:none;color:var(--accent);border-color:currentColor}
+.sergey #art svg{border-radius:8px}
+.zhanna .scene,.olga .scene,.izba .scene{grid-template-columns:50% 46%;grid-template-areas:"art lead" "art controls"}
+.zhanna #art svg{border-radius:20px}
+.zhanna .tabs{align-items:stretch}
+.zhanna button{flex:1}
+.zhanna .fine,.olga .fine,.izba .fine{text-align:left}
+.inga header,.natalia header,.sergey header{border-bottom:1px solid var(--edge)}
+.inga .scene{grid-template-columns:100%;grid-template-areas:"lead" "art" "tabs" "response";min-height:0;padding-top:28px}
+.inga .lead{text-align:center}
+.inga #art{padding:8px;background:#fff9e8;outline:1px solid #d6ba8e}
+.inga #copy{font-family:Georgia,serif}
+.inga .lead h1{font-size:clamp(44px,5vw,84px)}
+.inga .lead p{margin:16px auto 28px;max-width:68ch}
+.inga #art{max-width:1200px;width:100%;margin:auto}
+.inga .tabs{justify-content:center;gap:40px;margin:12px auto 0;width:100%;max-width:1200px}
+.inga .response{display:flex;justify-content:space-between;align-items:center;gap:32px;max-width:1200px;width:100%;margin:auto}
+.inga .row{justify-content:flex-start}
+.inga .send{flex-direction:column;gap:8px;margin:0;min-width:248px}
+.inga small{max-width:none}
+.alexandra #art{align-self:center}
+.alexandra #name{color:var(--accent)}
+.alexandra .tabs button{padding-inline:6px}
+.sergey .tabs button[aria-pressed=true]:before{display:inline-block;content:"";width:8px;height:8px;border-radius:4px;background:currentColor;margin:0 8px 2px 0}
+.izba .tabs button[aria-pressed=true]{background:var(--accent);color:var(--bg)}
+.alexandra #ask,.olga #ask,.olga button{border-radius:28px}
+.olga h1{font-size:clamp(48px,5.25vw,90px);font-weight:600;letter-spacing:-.05em}
+.olga #name{font-weight:600}
+.natalia .scene{grid-template-areas:"lead lead lead" "tabs art response";grid-template-columns:15% 40% 40%;align-items:center;min-height:min(720px,calc(100svh - 152px))}
+.natalia h1{font-weight:500;font-size:clamp(50px,5.5vw,96px)}
+.natalia .lead p{max-width:80ch}
+.natalia .tabs{flex-direction:column;gap:12px}
+.natalia button{width:100%;font-size:clamp(18px,1.8vw,28px);padding:12px 8px}
+.natalia .response{padding-bottom:24px}
+.izba h1{color:var(--accent);font-size:clamp(48px,5.3vw,90px)}
+.izba .scene:before,.izba footer:before{content:"";position:absolute;inset:0 0 auto;height:12px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 12'%3E%3Cpath fill='%23942b1b' d='M0 6L6 0l6 6-6 6zM16 6l4-4 4 4-4 4z'/%3E%3C/svg%3E") repeat-x}
+.izba .scene,.izba footer{position:relative}
+@media(max-width:1100px){
+body{font-size:16px;--pad:4vw}
+header{gap:24px}
+nav{gap:24px}
+header span{font-size:21px}
+button{padding:8px 12px}
+#ask{padding:12px 16px}
+.alexandra .tabs,.sergey .tabs{gap:16px}
+.send{gap:12px}
+.send small{max-width:120px}
+.inga .send small{max-width:none}
+}
+@media(max-width:880px){
+body{--pad:6vw}
+header{min-height:76px}
+nav{display:none}
+body .scene,.zhanna .scene,.olga .scene,.izba .scene,.natalia .scene{grid-template-columns:100%;grid-template-areas:"lead" "art" "controls";min-height:0;padding:28px 0;gap:20px}
+.natalia .scene{grid-template-areas:"lead" "art" "tabs" "response"}
+.inga .scene{gap:0}
+#art{margin:auto;width:min(100%,472px)}
+.inga #art{width:100%}
+h1,.izba h1,.natalia h1,.olga h1{font-size:clamp(44px,8.5vw,68px)}
+.lead p{max-width:none;margin-top:16px}
+.select,.natalia #answer{margin:0}
+.natalia #answer{margin-bottom:20px}
+.natalia .tabs{flex-direction:row;flex-wrap:nowrap}
+.natalia button{font-size:16px;padding:8px}
+#visit,footer{grid-template-columns:100%;gap:24px;padding:48px 0}
+.inga .response{display:block}
+.inga .send{align-items:start}
+.inga .tabs{gap:16px}
+.inga .lead{text-align:left}
+.inga .lead p{margin-left:0}
+.fine{text-align:left}
+}
+@media(max-width:560px){
+body{--pad:20px}
+header{gap:12px;font-size:14px}
+header span{font-size:18px;gap:8px}
+header svg{width:28px;height:28px}
+h1,.izba h1,.olga h1,.inga .lead h1,.natalia h1{font-size:clamp(36px,10.6vw,56px)}
+.lead p{font-size:17px}
+#art{max-width:380px}
+.inga #art{overflow:hidden;max-width:none}
+.inga #art svg{width:100%;min-height:138px}
+.inga #art{padding:4px}
+.sergey select{max-width:100%;width:100%}
+.sergey label{align-items:flex-start;flex-direction:column}
+.alexandra .tabs button{padding-inline:0}
+.inga .tabs,.sergey .tabs,.alexandra .tabs,.tabs{gap:4px;justify-content:space-between}
+button,.natalia button{font-size:14px;padding:8px}
+button{flex:auto}
+#answer{margin:20px 0}
+#name{font-size:23px}
+#meta{font-size:15px}
+.send{display:block;text-align:center;margin-top:20px}
+#ask{width:100%;margin:0 0 8px}
+select{padding:8px;font-size:14px}
+label{gap:8px}
+summary{font-size:18px}
+.natalia .tabs{gap:8px}
+.inga .send{min-width:0}
+}
+@media(max-width:360px){body{--pad:16px}header span{font-size:16px}button{padding:8px 5px}select{font-size:13px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+header>a.demo{border:0;font:500 15px/1.25 "Segoe UI",sans-serif;white-space:nowrap;gap:8px}
+header>a.demo::before{content:"";width:8px;height:8px;border-radius:4px;background:var(--accent)}
+dialog{background:var(--bg);color:var(--ink);border:1px solid var(--edge,var(--line));border-radius:16px;width:min(480px,92vw);padding:clamp(20px,4vw,36px);max-height:90svh;overflow:auto;margin:auto}
+dialog::backdrop{background:rgba(9,17,26,.63)}
+dialog p{margin:20px 0;white-space:pre-line;font:17px/1.5 "Segoe UI",sans-serif}
+dialog h2{font-size:clamp(26px,4vw,34px)}
+dialog small{display:block;color:inherit;font-size:15px;max-width:none}
+body dialog button{display:block;margin-top:24px;width:100%;border:0;border-radius:8px;background:var(--ink);color:var(--bg);font:500 17px/1.3 "Segoe UI",sans-serif;padding:12px}
+body dialog button:hover{background:var(--accent);color:var(--btn,white)}
+footer .notice{font:18px/1.5 "Segoe UI",sans-serif;align-self:center;max-width:38ch}
+@media(max-width:560px){header>a.demo{font-size:14px;gap:5px}}
+</style><link rel="icon" href="data:,"></head>
+<body class="alexandra"><header><span><svg aria-hidden="true" viewBox="0 0 36 36" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round" fill="none"><path d="M4 31V6h6v6h6V6h5v6h5V6h6v25H4M14 31v-9a4 4 0 1 1 8 0v9"/></svg>Александра Вишняускене</span><nav><a href="#choose">Остановки</a><a href="#visit">Вопросы</a></nav><a class="demo" href="#contacts">Демо сайта</a></header>
+<main><section class="scene"><div class="lead"><h1>Из замка<br>к морю</h1><p>За пять часов побываем в Шаакене, увидим кирху XIV века, заглянем на сыроварню и пройдёмся по Зеленоградску. Что вам интереснее всего?</p></div><div id="art" data-state="0"><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Пейзаж в арочном окне" viewBox="0 0 720 640"><defs><clipPath id="arch"><path d="M82 628V293a278 278 0 0 1 556 0V628Z"/></clipPath></defs><g clip-path="url(#arch)"><rect x="0" y="0" width="720" height="640" rx="0" fill="#eabb64"/><circle cx="375" cy="211" r="138" fill="#ffedbe"/><g transform="translate(299 118) scale(1) rotate(0)"><g transform="translate(0 0) scale(0.72) rotate(0)"><path d="M0 0q11 -2 17 7q4 -10 17 -11" stroke="#163749" stroke-width="3" fill="none" stroke-linecap="round" /></g><g transform="translate(46 20.004543390164997) scale(0.82) rotate(0)"><path d="M0 0q11 -2 17 7q4 -10 17 -11" stroke="#163749" stroke-width="3" fill="none" stroke-linecap="round" /></g><g transform="translate(92 -16.649654896774422) scale(0.9199999999999999) rotate(0)"><path d="M0 0q11 -2 17 7q4 -10 17 -11" stroke="#163749" stroke-width="3" fill="none" stroke-linecap="round" /></g></g><path d="M0 409L98 284L218 364L540 224L720 315V640H0Z" fill="#759475" opacity="1"/><g class="layer l0"><rect x="226" y="315" width="317" height="195" rx="0" fill="#973f2a"/><path d="M204 340L270 247H516L547 340Z" fill="#573937" opacity="1"/><g transform="translate(240 485) scale(0.81) rotate(0)"><rect x="-45" y="-190" width="90" height="190" rx="0" fill="#b45432"/><path d="M-62 -188L0 -320L62 -188Z" fill="#163749" opacity="1"/><path d="M0 -320L62 -188H0Z" fill="#3d5a5a" opacity="1"/><path d="M0 -320v-42" stroke="#202333" stroke-width="3" fill="none" stroke-linecap="round" /><path d="M0 -362L62 -346L0 -330Z" fill="#a73f2e" opacity="1"/><rect x="-26" y="-160" width="17" height="42" rx="9" fill="#163749"/><rect x="7" y="-160" width="17" height="42" rx="9" fill="#163749"/><rect x="-26" y="-90" width="17" height="42" rx="9" fill="#163749"/><rect x="7" y="-90" width="17" height="42" rx="9" fill="#163749"/></g><g transform="translate(483 491) scale(1) rotate(0)"><rect x="-45" y="-190" width="90" height="190" rx="0" fill="#b45432"/><path d="M-62 -188L0 -320L62 -188Z" fill="#163749" opacity="1"/><path d="M0 -320L62 -188H0Z" fill="#3d5a5a" opacity="1"/><path d="M0 -320v-42" stroke="#202333" stroke-width="3" fill="none" stroke-linecap="round" /><path d="M0 -362L62 -346L0 -330Z" fill="#a73f2e" opacity="1"/><rect x="-26" y="-160" width="17" height="42" rx="9" fill="#163749"/><rect x="7" y="-160" width="17" height="42" rx="9" fill="#163749"/><rect x="-26" y="-90" width="17" height="42" rx="9" fill="#163749"/><rect x="7" y="-90" width="17" height="42" rx="9" fill="#163749"/></g><rect x="311" y="387" width="77" height="124" rx="39" fill="#422a2e"/><rect x="299" y="304" width="13" height="28" rx="6" fill="#ffedbe"/><rect x="320" y="304" width="13" height="28" rx="6" fill="#ffedbe"/><rect x="341" y="304" width="13" height="28" rx="6" fill="#ffedbe"/><rect x="362" y="304" width="13" height="28" rx="6" fill="#ffedbe"/><rect x="383" y="304" width="13" height="28" rx="6" fill="#ffedbe"/><rect x="404" y="304" width="13" height="28" rx="6" fill="#ffedbe"/></g><g class="layer l1"><g transform="translate(302 338) scale(1.18) rotate(0)"><circle cx="0" cy="0" r="145" fill="#b2622c"/><circle cx="0" cy="-16" r="145" fill="#ffdc76"/><path d="M0 0L173 -39L205 107L39 167Z" fill="#d79437" opacity="1"/><path d="M0 0L146 -62L205 107L35 115Z" fill="#fff0ad" opacity="1"/><circle cx="-94" cy="-28" r="9" fill="#dd9b43"/><circle cx="-71" cy="-52.474296303698594" r="10" fill="#dd9b43"/><circle cx="-48" cy="-71.4171531199529" r="11" fill="#dd9b43"/><circle cx="-25" cy="-80.54729245415939" r="9" fill="#dd9b43"/><circle cx="-2" cy="-77.80121010532221" r="10" fill="#dd9b43"/><circle cx="21" cy="-63.799548569211" r="11" fill="#dd9b43"/><circle cx="44" cy="-41.70682553203888" r="9" fill="#dd9b43"/><circle cx="67" cy="-16.516220739468878" r="10" fill="#dd9b43"/><circle cx="68" cy="53" r="18" fill="#df9f46"/><circle cx="146" cy="74" r="13" fill="#dda14b"/></g></g><g class="layer l2"><rect x="0" y="368" width="720" height="200" rx="0" fill="#579692"/><rect x="-22" y="376" width="13" height="1" rx="2" fill="#b2ceaa"/><rect x="91" y="413" width="20" height="2" rx="2" fill="#b2ceaa"/><rect x="204" y="450" width="27" height="3" rx="2" fill="#b2ceaa"/><rect x="317" y="487" width="34" height="1" rx="2" fill="#b2ceaa"/><rect x="430" y="524" width="41" height="2" rx="2" fill="#b2ceaa"/><rect x="543" y="386" width="48" height="3" rx="2" fill="#b2ceaa"/><rect x="656" y="423" width="55" height="1" rx="2" fill="#b2ceaa"/><rect x="49" y="460" width="62" height="2" rx="2" fill="#b2ceaa"/><rect x="162" y="497" width="69" height="3" rx="2" fill="#b2ceaa"/><rect x="275" y="534" width="76" height="1" rx="2" fill="#b2ceaa"/><rect x="388" y="396" width="83" height="2" rx="2" fill="#b2ceaa"/><rect x="501" y="433" width="90" height="3" rx="2" fill="#b2ceaa"/><rect x="614" y="470" width="18" height="1" rx="2" fill="#b2ceaa"/><rect x="7" y="507" width="25" height="2" rx="2" fill="#b2ceaa"/><rect x="120" y="544" width="32" height="3" rx="2" fill="#b2ceaa"/><rect x="233" y="406" width="39" height="1" rx="2" fill="#b2ceaa"/><rect x="346" y="443" width="46" height="2" rx="2" fill="#b2ceaa"/><rect x="459" y="480" width="53" height="3" rx="2" fill="#b2ceaa"/><rect x="572" y="517" width="60" height="1" rx="2" fill="#b2ceaa"/><rect x="685" y="379" width="67" height="2" rx="2" fill="#b2ceaa"/><rect x="78" y="416" width="74" height="3" rx="2" fill="#b2ceaa"/><rect x="191" y="453" width="81" height="1" rx="2" fill="#b2ceaa"/><rect x="304" y="490" width="88" height="2" rx="2" fill="#b2ceaa"/><rect x="417" y="527" width="16" height="3" rx="2" fill="#b2ceaa"/><rect x="530" y="389" width="23" height="1" rx="2" fill="#b2ceaa"/><rect x="643" y="426" width="30" height="2" rx="2" fill="#b2ceaa"/><rect x="36" y="463" width="37" height="3" rx="2" fill="#b2ceaa"/><rect x="149" y="500" width="44" height="1" rx="2" fill="#b2ceaa"/><rect x="262" y="537" width="51" height="2" rx="2" fill="#b2ceaa"/><rect x="375" y="399" width="58" height="3" rx="2" fill="#b2ceaa"/><rect x="488" y="436" width="65" height="1" rx="2" fill="#b2ceaa"/><rect x="601" y="473" width="72" height="2" rx="2" fill="#b2ceaa"/><rect x="-6" y="510" width="79" height="3" rx="2" fill="#b2ceaa"/><rect x="107" y="547" width="86" height="1" rx="2" fill="#b2ceaa"/><rect x="220" y="409" width="14" height="2" rx="2" fill="#b2ceaa"/><rect x="333" y="446" width="21" height="3" rx="2" fill="#b2ceaa"/><rect x="446" y="483" width="28" height="1" rx="2" fill="#b2ceaa"/><rect x="559" y="520" width="35" height="2" rx="2" fill="#b2ceaa"/><rect x="672" y="382" width="42" height="3" rx="2" fill="#b2ceaa"/><rect x="65" y="419" width="49" height="1" rx="2" fill="#b2ceaa"/><rect x="178" y="456" width="56" height="2" rx="2" fill="#b2ceaa"/><rect x="291" y="493" width="63" height="3" rx="2" fill="#b2ceaa"/><rect x="404" y="530" width="70" height="1" rx="2" fill="#b2ceaa"/><rect x="517" y="392" width="77" height="2" rx="2" fill="#b2ceaa"/><rect x="630" y="429" width="84" height="3" rx="2" fill="#b2ceaa"/><rect x="23" y="466" width="91" height="1" rx="2" fill="#b2ceaa"/><rect x="136" y="503" width="19" height="2" rx="2" fill="#b2ceaa"/><rect x="249" y="540" width="26" height="3" rx="2" fill="#b2ceaa"/><rect x="362" y="402" width="33" height="1" rx="2" fill="#b2ceaa"/><rect x="475" y="439" width="40" height="2" rx="2" fill="#b2ceaa"/><rect x="588" y="476" width="47" height="3" rx="2" fill="#b2ceaa"/><rect x="-19" y="513" width="54" height="1" rx="2" fill="#b2ceaa"/><rect x="94" y="550" width="61" height="2" rx="2" fill="#b2ceaa"/><rect x="207" y="412" width="68" height="3" rx="2" fill="#b2ceaa"/><rect x="320" y="449" width="75" height="1" rx="2" fill="#b2ceaa"/><rect x="433" y="486" width="82" height="2" rx="2" fill="#b2ceaa"/><rect x="546" y="523" width="89" height="3" rx="2" fill="#b2ceaa"/><rect x="659" y="385" width="17" height="1" rx="2" fill="#b2ceaa"/><rect x="52" y="422" width="24" height="2" rx="2" fill="#b2ceaa"/><rect x="165" y="459" width="31" height="3" rx="2" fill="#b2ceaa"/><rect x="278" y="496" width="38" height="1" rx="2" fill="#b2ceaa"/><rect x="391" y="533" width="45" height="2" rx="2" fill="#b2ceaa"/><rect x="504" y="395" width="52" height="3" rx="2" fill="#b2ceaa"/><rect x="617" y="432" width="59" height="1" rx="2" fill="#b2ceaa"/><rect x="10" y="469" width="66" height="2" rx="2" fill="#b2ceaa"/><rect x="123" y="506" width="73" height="3" rx="2" fill="#b2ceaa"/><g transform="translate(126 382) scale(1) rotate(0)"><rect x="-48" y="-98" width="96" height="98" rx="0" fill="#b5613c"/><path d="M-48 -98L0 -153L48 -98Z" fill="#b5613c" opacity="1"/><path d="M-58 -94L0 -163L58 -94H45L0 -146L-45 -94Z" fill="#163749" opacity="1"/><circle cx="0" cy="-113" r="8" fill="#ffedbe"/><rect x="-35" y="-87" width="16" height="27" rx="2" fill="#ffedbe"/><path d="M-27 -87v27" stroke="#b5613c" stroke-width="2" fill="none" stroke-linecap="round" /><rect x="-9" y="-87" width="16" height="27" rx="2" fill="#ffedbe"/><path d="M-1 -87v27" stroke="#b5613c" stroke-width="2" fill="none" stroke-linecap="round" /><rect x="17" y="-87" width="16" height="27" rx="2" fill="#ffedbe"/><path d="M25 -87v27" stroke="#b5613c" stroke-width="2" fill="none" stroke-linecap="round" /><rect x="-35" y="-47" width="16" height="27" rx="2" fill="#ffedbe"/><path d="M-27 -47v27" stroke="#b5613c" stroke-width="2" fill="none" stroke-linecap="round" /><rect x="-9" y="-47" width="16" height="27" rx="2" fill="#ffedbe"/><path d="M-1 -47v27" stroke="#b5613c" stroke-width="2" fill="none" stroke-linecap="round" /><rect x="17" y="-47" width="16" height="27" rx="2" fill="#ffedbe"/><path d="M25 -47v27" stroke="#b5613c" stroke-width="2" fill="none" stroke-linecap="round" /></g><g transform="translate(251 382) scale(1.3) rotate(0)"><rect x="-48" y="-98" width="96" height="98" rx="0" fill="#b5613c"/><path d="M-48 -98L0 -153L48 -98Z" fill="#b5613c" opacity="1"/><path d="M-58 -94L0 -163L58 -94H45L0 -146L-45 -94Z" fill="#163749" opacity="1"/><circle cx="0" cy="-113" r="8" fill="#ffedbe"/><rect x="-35" y="-87" width="16" height="27" rx="2" fill="#ffedbe"/><path d="M-27 -87v27" stroke="#b5613c" stroke-width="2" fill="none" stroke-linecap="round" /><rect x="-9" y="-87" width="16" height="27" rx="2" fill="#ffedbe"/><path d="M-1 -87v27" stroke="#b5613c" stroke-width="2" fill="none" stroke-linecap="round" /><rect x="17" y="-87" width="16" height="27" rx="2" fill="#ffedbe"/><path d="M25 -87v27" stroke="#b5613c" stroke-width="2" fill="none" stroke-linecap="round" /><rect x="-35" y="-47" width="16" height="27" rx="2" fill="#ffedbe"/><path d="M-27 -47v27" stroke="#b5613c" stroke-width="2" fill="none" stroke-linecap="round" /><rect x="-9" y="-47" width="16" height="27" rx="2" fill="#ffedbe"/><path d="M-1 -47v27" stroke="#b5613c" stroke-width="2" fill="none" stroke-linecap="round" /><rect x="17" y="-47" width="16" height="27" rx="2" fill="#ffedbe"/><path d="M25 -47v27" stroke="#b5613c" stroke-width="2" fill="none" stroke-linecap="round" /></g><g transform="translate(376 382) scale(1) rotate(0)"><rect x="-48" y="-98" width="96" height="98" rx="0" fill="#b5613c"/><path d="M-48 -98L0 -153L48 -98Z" fill="#b5613c" opacity="1"/><path d="M-58 -94L0 -163L58 -94H45L0 -146L-45 -94Z" fill="#163749" opacity="1"/><circle cx="0" cy="-113" r="8" fill="#ffedbe"/><rect x="-35" y="-87" width="16" height="27" rx="2" fill="#ffedbe"/><path d="M-27 -87v27" stroke="#b5613c" stroke-width="2" fill="none" stroke-linecap="round" /><rect x="-9" y="-87" width="16" height="27" rx="2" fill="#ffedbe"/><path d="M-1 -87v27" stroke="#b5613c" stroke-width="2" fill="none" stroke-linecap="round" /><rect x="17" y="-87" width="16" height="27" rx="2" fill="#ffedbe"/><path d="M25 -87v27" stroke="#b5613c" stroke-width="2" fill="none" stroke-linecap="round" /><rect x="-35" y="-47" width="16" height="27" rx="2" fill="#ffedbe"/><path d="M-27 -47v27" stroke="#b5613c" stroke-width="2" fill="none" stroke-linecap="round" /><rect x="-9" y="-47" width="16" height="27" rx="2" fill="#ffedbe"/><path d="M-1 -47v27" stroke="#b5613c" stroke-width="2" fill="none" stroke-linecap="round" /><rect x="17" y="-47" width="16" height="27" rx="2" fill="#ffedbe"/><path d="M25 -47v27" stroke="#b5613c" stroke-width="2" fill="none" stroke-linecap="round" /></g><g transform="translate(501 382) scale(1.3) rotate(0)"><rect x="-48" y="-98" width="96" height="98" rx="0" fill="#b5613c"/><path d="M-48 -98L0 -153L48 -98Z" fill="#b5613c" opacity="1"/><path d="M-58 -94L0 -163L58 -94H45L0 -146L-45 -94Z" fill="#163749" opacity="1"/><circle cx="0" cy="-113" r="8" fill="#ffedbe"/><rect x="-35" y="-87" width="16" height="27" rx="2" fill="#ffedbe"/><path d="M-27 -87v27" stroke="#b5613c" stroke-width="2" fill="none" stroke-linecap="round" /><rect x="-9" y="-87" width="16" height="27" rx="2" fill="#ffedbe"/><path d="M-1 -87v27" stroke="#b5613c" stroke-width="2" fill="none" stroke-linecap="round" /><rect x="17" y="-87" width="16" height="27" rx="2" fill="#ffedbe"/><path d="M25 -87v27" stroke="#b5613c" stroke-width="2" fill="none" stroke-linecap="round" /><rect x="-35" y="-47" width="16" height="27" rx="2" fill="#ffedbe"/><path d="M-27 -47v27" stroke="#b5613c" stroke-width="2" fill="none" stroke-linecap="round" /><rect x="-9" y="-47" width="16" height="27" rx="2" fill="#ffedbe"/><path d="M-1 -47v27" stroke="#b5613c" stroke-width="2" fill="none" stroke-linecap="round" /><rect x="17" y="-47" width="16" height="27" rx="2" fill="#ffedbe"/><path d="M25 -47v27" stroke="#b5613c" stroke-width="2" fill="none" stroke-linecap="round" /></g></g><path d="M0 421Q419 593 720 413V640H0Z" fill="#35644b" opacity="1"/><path d="M0 624Q303 483 720 492V640H0Z" fill="#204a3a" opacity="1"/><g transform="translate(72 580) scale(0.8) rotate(0)"><path d="M-3 0v-30h-35l19 -33h-11l19 -32h-10L0 -143L21 -95H11L30 -63H19L38 -30H3V0Z" fill="#123b32" opacity="1"/></g><g transform="translate(543 605) scale(1) rotate(0)"><path d="M-3 0v-30h-35l19 -33h-11l19 -32h-10L0 -143L21 -95H11L30 -63H19L38 -30H3V0Z" fill="#133529" opacity="1"/></g><g transform="translate(96 609) scale(1.11) rotate(0)"><path d="M-3 0v-30h-35l19 -33h-11l19 -32h-10L0 -143L21 -95H11L30 -63H19L38 -30H3V0Z" fill="#123b32" opacity="1"/></g><g transform="translate(567 587) scale(1.31) rotate(0)"><path d="M-3 0v-30h-35l19 -33h-11l19 -32h-10L0 -143L21 -95H11L30 -63H19L38 -30H3V0Z" fill="#133529" opacity="1"/></g><g transform="translate(120 638) scale(1.42) rotate(0)"><path d="M-3 0v-30h-35l19 -33h-11l19 -32h-10L0 -143L21 -95H11L30 -63H19L38 -30H3V0Z" fill="#123b32" opacity="1"/></g><g transform="translate(591 569) scale(1.62) rotate(0)"><path d="M-3 0v-30h-35l19 -33h-11l19 -32h-10L0 -143L21 -95H11L30 -63H19L38 -30H3V0Z" fill="#133529" opacity="1"/></g><g transform="translate(144 580) scale(1.73) rotate(0)"><path d="M-3 0v-30h-35l19 -33h-11l19 -32h-10L0 -143L21 -95H11L30 -63H19L38 -30H3V0Z" fill="#123b32" opacity="1"/></g><g transform="translate(615 605) scale(1.93) rotate(0)"><path d="M-3 0v-30h-35l19 -33h-11l19 -32h-10L0 -143L21 -95H11L30 -63H19L38 -30H3V0Z" fill="#133529" opacity="1"/></g><g transform="translate(168 609) scale(0.8) rotate(0)"><path d="M-3 0v-30h-35l19 -33h-11l19 -32h-10L0 -143L21 -95H11L30 -63H19L38 -30H3V0Z" fill="#123b32" opacity="1"/></g><g transform="translate(639 587) scale(1) rotate(0)"><path d="M-3 0v-30h-35l19 -33h-11l19 -32h-10L0 -143L21 -95H11L30 -63H19L38 -30H3V0Z" fill="#133529" opacity="1"/></g><g transform="translate(192 638) scale(1.11) rotate(0)"><path d="M-3 0v-30h-35l19 -33h-11l19 -32h-10L0 -143L21 -95H11L30 -63H19L38 -30H3V0Z" fill="#123b32" opacity="1"/></g><g transform="translate(663 569) scale(1.31) rotate(0)"><path d="M-3 0v-30h-35l19 -33h-11l19 -32h-10L0 -143L21 -95H11L30 -63H19L38 -30H3V0Z" fill="#133529" opacity="1"/></g><g transform="translate(216 580) scale(1.42) rotate(0)"><path d="M-3 0v-30h-35l19 -33h-11l19 -32h-10L0 -143L21 -95H11L30 -63H19L38 -30H3V0Z" fill="#123b32" opacity="1"/></g><g transform="translate(687 605) scale(1.62) rotate(0)"><path d="M-3 0v-30h-35l19 -33h-11l19 -32h-10L0 -143L21 -95H11L30 -63H19L38 -30H3V0Z" fill="#133529" opacity="1"/></g><circle cx="134" cy="577" r="3" fill="#ecb64e"/><circle cx="153" cy="599.9945309551576" r="4" fill="#ecb64e"/><circle cx="172" cy="611.6712574493205" r="5" fill="#ecb64e"/><circle cx="191" cy="606.2829473487619" r="3" fill="#ecb64e"/><circle cx="210" cy="586.4817025907754" r="4" fill="#ecb64e"/><circle cx="229" cy="562.0136065676347" r="5" fill="#ecb64e"/><circle cx="248" cy="544.9217458229529" r="3" fill="#ecb64e"/><circle cx="267" cy="543.6186571534184" r="4" fill="#ecb64e"/><circle cx="286" cy="558.745714926958" r="5" fill="#ecb64e"/><circle cx="305" cy="582.8574495105983" r="3" fill="#ecb64e"/><circle cx="324" cy="604.0861738545261" r="4" fill="#ecb64e"/><circle cx="343" cy="611.9832055503256" r="5" fill="#ecb64e"/><circle cx="362" cy="602.6616612025653" r="3" fill="#ecb64e"/><circle cx="381" cy="580.7095629112905" r="4" fill="#ecb64e"/><circle cx="400" cy="556.9316344803352" r="5" fill="#ecb64e"/><circle cx="419" cy="543.031265076188" r="3" fill="#ecb64e"/><circle cx="438" cy="545.8501538471609" r="4" fill="#ecb64e"/><circle cx="457" cy="564.0008564496668" r="5" fill="#ecb64e"/><circle cx="476" cy="588.5496788985823" r="3" fill="#ecb64e"/><circle cx="495" cy="607.4138014674983" r="4" fill="#ecb64e"/><circle cx="514" cy="611.3083880804109" r="5" fill="#ecb64e"/><circle cx="533" cy="598.3165407659152" r="3" fill="#ecb64e"/><circle cx="552" cy="574.832788196038" r="4" fill="#ecb64e"/><circle cx="571" cy="552.415727504792" r="5" fill="#ecb64e"/><circle cx="590" cy="542.0989348929072" r="3" fill="#ecb64e"/></g><path d="M67 639V294a293 293 0 0 1 586 0V639Z" stroke="#ebc778" stroke-width="3" fill="none" stroke-linecap="round" /></svg></div><div class="select"><div class="tabs" id="choose"><button data-pick="0" aria-pressed="true">Замок</button><button data-pick="1" aria-pressed="false">Дегустация</button><button data-pick="2" aria-pressed="false">Море</button></div><div class="response"><div id="answer" aria-live="polite"><div class="row"><h2 id="name">Замок Шаакен</h2><span id="meta">История</span></div><p id="copy">Остановимся на истории замка. Заодно поговорим о том, как выглядели эти места в Средние века.</p></div><div class="send"><a id="ask" href="#sample" role="button" aria-haspopup="dialog">Передать пожелания</a><small>Показать пример письма</small></div></div></div></section>
+<div class="fine">Все три остановки входят в маршрут.</div>
+<section id="visit"><h2>О поездке</h2><div>
+<details><summary>Нужно выбрать только одну остановку?</summary><p>Нет, в программу входят все три. Отметьте то, что особенно хочется увидеть, и я учту это при подготовке поездки.</p></details><details><summary>Как согласовать поездку?</summary><p>Напишите дату, количество гостей и место, откуда удобно выехать. Обсудим транспорт, стоимость и дополнительные расходы до бронирования.</p></details></div></section></main>
+<footer id="contacts"><div><h2>Александра Вишняускене</h2><p>Калининградская область</p></div><div class="notice">Неофициальный макет сайта. В демоверсии можно посмотреть пример обращения без отправки.</div>
+<small>Демонстрационная версия. Даты и условия уточняйте у гида. Страница не отправляет заявки.</small></footer><dialog id="sample" aria-labelledby="sample-title"><h2 id="sample-title">Пример обращения</h2><p id="message"></p><small>Это демоверсия. Сообщение не отправлено, запись не оформлена.</small><button type="button" autofocus>Вернуться к выбору</button></dialog><script>const rows=[["Замок","Замок Шаакен","История","Остановимся на истории замка. Заодно поговорим о том, как выглядели эти места в Средние века."],["Дегустация","Сыроварня","Местные вкусы","Здесь можно попробовать крафтовые сыры и шоколад. Условия дегустации уточним перед поездкой."],["Море","Зеленоградск","Прогулка","Завершим поездку на побережье. Если хочется больше времени провести у моря, скажите об этом заранее."]],el=id=>document.getElementById(id)
+const tabs=Array.from(document.querySelectorAll('[data-pick]'))
+let pick=0
+function show(i){
+pick=i
+tabs.forEach((b,j)=>b.setAttribute('aria-pressed',j===i))
+el('art').dataset.state=i
+const [label,name,meta,desc]=rows[i]
+
+el('name').textContent=name
+el('meta').textContent=meta
+el('copy').textContent=desc
+let body='Здравствуйте!\n\nХочется поехать из замка к морю. Больше всего интересует остановка «'+name+'».'
+if(el('pref'))body+='\n — '+el('pref').value+'.'
+body+='\nПодскажите, пожалуйста, свободные даты и стоимость.'
+el('message').textContent=body
+}
+tabs.forEach((b,i)=>b.addEventListener('click',()=>show(i)))
+if(el('pref'))el('pref').addEventListener('change',()=>show(pick))
+show(0)
+const popup=document.getElementById('sample')
+const trigger=document.querySelector('#ask,#request')
+trigger.addEventListener('click',event=>{event.preventDefault();popup.showModal()})
+trigger.addEventListener('keydown',event=>{if(event.key===' '){event.preventDefault();trigger.click()}})
+popup.querySelector('button').addEventListener('click',()=>popup.close())
+popup.addEventListener('click',event=>{if(event.target===popup){
+const r=popup.getBoundingClientRect()
+if(event.clientX<r.left||event.clientX>r.right||event.clientY<r.top||event.clientY>r.bottom)popup.close()
+}})
+</script></body></html>

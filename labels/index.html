@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-seQ5x5eURFKtofNKRddRdXUO2vb24I1zCsgMt9eNtAQ='; style-src 'sha256-bRwHPhemAGPKO5Se2TsvztpFOW9KNQL8plrTV3lhRKw='; img-src data:; base-uri 'none'; form-action 'none'">
+<meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer"><meta name="description" content="Больше 415 000 этикеток за полвека. На площади в несколько квадратных сантиметров помещаются и старт ракеты, и финиш забега."><title>Демонстрация · Музей спичечной этикетки — темы выставок</title><style>*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:var(--bg);font:17px/1.5 "Segoe UI",sans-serif;--pad:max(6vw,(100vw - 1400px)/2);--line:color-mix(in srgb,var(--ink) 24%,transparent);--small:color-mix(in srgb,var(--ink) 78%,var(--bg))}
+.glina{--bg:#eae5f5;--ink:#32234a;--accent:#593497;--display:Georgia,serif;font-family:"Trebuchet MS",sans-serif}
+.museum{--bg:#ede9de;--ink:#24231f;--accent:#ae3022;--display:"Franklin Gothic Medium",Arial,sans-serif}
+.more{--bg:#f4f6ed;--ink:#073b49;--accent:#075b60;--display:Bahnschrift,"Trebuchet MS",sans-serif}
+h1,h2,p{margin:0}h1,h2{font:400 1em/1.04 var(--display);letter-spacing:-.036em}
+a,button,summary{color:inherit;cursor:pointer;font:inherit;outline-offset:4px}
+a{display:inline-flex;align-items:center;text-decoration:none;min-height:44px}
+a:hover,summary:hover{color:var(--accent);text-decoration:underline;text-underline-offset:5px}
+:focus-visible{outline:3px solid var(--ink)}
+header,.brand,nav,.tabs,.act,#result h2{display:flex;align-items:center}
+header{margin:auto;padding:0 var(--pad);height:92px;position:relative;z-index:2;gap:40px;font-size:16px}
+.brand{font:400 24px/1 var(--display);gap:12px;margin-right:auto}
+.brand svg{height:36px;width:36px;color:var(--accent)}
+nav{gap:40px}
+header>a{border-bottom:1px solid}
+.scene{display:grid;grid-template-columns:46% 54%;grid-template-areas:"intro art" "choice art";align-content:center;padding:32px var(--pad) 24px;min-height:min(760px,calc(100svh - 148px))}
+.intro{grid-area:intro;align-self:end}
+h1{font-size:clamp(52px,6.6vw,112px)}
+.intro p{font-size:clamp(18px,1.4vw,22px);max-width:440px;margin-top:24px;color:var(--small);text-wrap:pretty}
+#art{grid-area:art;align-self:center;pointer-events:none}
+#art svg{width:100%;display:block}
+.v{opacity:0;transition:opacity .24s ease}
+[data-state="0"] .v0,[data-state="1"] .v1,[data-state="2"] .v2{opacity:1}
+#choice{grid-area:choice;align-self:start;margin-top:32px;max-width:480px;scroll-margin-top:48px}
+.tabs{gap:8px;flex-wrap:wrap}
+button{border:none;background:none;min-height:44px;padding:8px 16px;border-radius:8px;transition:background-color .16s ease,color .16s ease}
+.glina button{border:1px solid var(--line);border-radius:24px}
+button:hover{background:var(--line)}
+.glina button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+#result{padding-top:24px}
+#result h2{font-size:clamp(24px,2.1vw,34px);justify-content:space-between;gap:8px}
+#price{font:500 22px/1.3 "Segoe UI",sans-serif;letter-spacing:0;font-variant-numeric:tabular-nums}
+#copy{margin:12px 0 0;min-height:4.5em;color:var(--small)}
+.act{gap:16px;margin-top:16px}
+#request{color:white;background:var(--accent);border-radius:8px;justify-content:center;text-align:center;padding:12px 24px;font-weight:500;min-height:52px;transition:background-color .16s ease}
+#request:hover{background:var(--ink);text-decoration:none}
+small,aside{font-size:14px;color:var(--small)}
+.act small{max-width:148px}
+aside{padding:0 var(--pad) 32px;text-align:right}
+.info,footer{display:grid;grid-template-columns:44% 1fr;gap:40px;padding:80px var(--pad)}
+.info{background:color-mix(in srgb,var(--bg) 42%,white)}
+.info h2,footer h2{font-size:clamp(36px,3.8vw,60px);text-wrap:balance}
+details{border-bottom:1px solid var(--line)}
+summary{list-style:none;padding:20px 0;display:flex;align-items:center;justify-content:space-between;gap:12px;font-size:20px}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";font:28px/1 Arial}
+details[open] summary:after{content:"−"}
+details p{max-width:52ch;margin-bottom:24px}
+footer{padding-bottom:40px}
+footer a{display:flex;font-size:clamp(20px,2vw,32px);width:fit-content;overflow-wrap:anywhere;max-width:100%}
+footer p{margin-top:16px}
+footer small{grid-column:1/-1}
+.museum .scene{grid-template-columns:54% 46%;grid-template-areas:"art intro" "art choice"}
+.museum h1{font-size:clamp(46px,4.9vw,84px)}
+.museum .intro p,.museum #copy{font-family:Georgia,serif;line-height:1.55;max-width:500px}
+.museum #art{width:98%;margin-left:-4%}
+.museum .tabs,.more .tabs{border-block:1px solid var(--line);gap:20px}
+.museum button,.more button{border-radius:0;padding:12px 0;border-bottom:3px solid transparent}
+.museum button[aria-pressed=true],.more button[aria-pressed=true]{color:var(--accent);border-color:currentColor}
+.museum aside{text-align:left}
+.more header{margin-bottom:-92px}
+.more .scene{grid-template-columns:1fr;grid-template-areas:"intro" "choice";position:relative;padding:0;min-height:0}
+.more .scene{background:#f8eaca}
+.more #art{grid-area:intro;align-self:end;z-index:0;margin-top:clamp(20px,calc(320px - 18vw),168px)}
+.more .intro{padding:0 var(--pad);align-self:start;margin-top:clamp(108px,8vw,136px);position:relative;z-index:1}
+.more h1{font-size:clamp(60px,7vw,128px);line-height:.96}
+.more .intro p{max-width:34vw;color:var(--ink);margin-top:16px}
+.more #choice{background:var(--bg);margin:0;max-width:none;display:grid;grid-template-columns:40% 1fr auto;align-items:center;gap:32px;padding:32px var(--pad) 16px}
+.more .tabs{gap:8px 20px;width:fit-content;border-top:0}
+.more #result,.more .act{padding:0;margin:0}
+.more #result h2{font-size:24px}
+.more #copy{min-height:3em;font-size:16px}
+.more .act{flex-direction:column;gap:8px}
+.more .act small{max-width:none;font-size:13px}
+.more aside{text-align:left}
+@media(max-width:1150px){
+.more #choice{grid-template-columns:1fr auto;gap:20px}
+.more .tabs{grid-column:1/-1}
+.more .intro{margin:108px 0 0}
+.more .intro p{max-width:42vw;font-size:16px}
+.more h1{font-size:6vw}
+}
+@media(max-width:900px){
+body{--pad:5vw}
+header{height:76px;gap:24px}
+nav{gap:24px}
+.scene,.museum .scene{grid-template-columns:1fr;grid-template-areas:"intro" "art" "choice";padding-top:36px}
+.intro,#choice,.intro p,.museum .intro p{max-width:none}
+#art,.museum #art{width:min(96%,480px);margin:0 auto}
+#choice{margin:0}
+h1,.museum h1{font-size:clamp(44px,8.5vw,68px)}
+aside,.museum aside{text-align:left;padding-top:20px}
+#copy{min-height:auto}
+.info,footer{grid-template-columns:1fr;gap:24px;padding:48px var(--pad)}
+.more header{margin:0;background:#f8eaca}
+.more .scene{grid-template-areas:"intro" "art" "choice"}
+.more .intro{margin:0;padding-top:32px}
+.more h1{font-size:64px}
+.more .intro p{max-width:420px;font-size:18px}
+.more #art{width:100%;grid-area:art;margin-top:0}
+.more #choice{background:var(--bg);margin:0;padding:16px var(--pad)}
+}
+@media(max-width:680px){
+body{--pad:24px;font-size:16px}
+header{font-size:14px;gap:12px}
+.brand{font-size:20px;gap:8px}
+.brand svg{width:28px;height:28px;flex-shrink:0}
+nav{display:none}
+.scene,.museum .scene{padding-top:20px}
+h1,.more h1{font-size:clamp(42px,12vw,60px)}
+.museum h1{font-size:clamp(32px,9vw,52px)}
+.intro p,.more .intro p{margin-top:16px;font-size:17px}
+#art,.museum #art{width:min(88%,360px)}
+.more .intro{padding-top:20px}
+.more #choice{display:block}
+.more #art{width:100%;overflow:hidden}
+.more #art svg{width:150%;margin-left:-44%}
+.more #result{margin:20px 0}
+.more .act,.act{align-items:flex-start;flex-direction:column;gap:8px}
+.act small{max-width:none}
+.tabs,.museum .tabs,.more .tabs{justify-content:space-between;gap:4px;width:100%}
+.glina button{flex:1}
+button{font-size:15px;padding:8px 12px}
+.more button{font-size:14px;max-width:31%;line-height:1.2}
+#request{width:100%}
+#price{font-size:18px}
+#result h2{font-size:22px}
+summary{font-size:18px}
+}
+@media(max-width:370px){
+body{--pad:16px}
+button{padding:8px;font-size:14px}
+.brand{font-size:17px}
+.more button{font-size:13px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+header>a.demo{border:0;font:500 15px/1.25 "Segoe UI",sans-serif;white-space:nowrap;gap:8px}
+header>a.demo::before{content:"";width:8px;height:8px;border-radius:4px;background:var(--accent)}
+dialog{background:var(--bg);color:var(--ink);border:1px solid var(--edge,var(--line));border-radius:16px;width:min(480px,92vw);padding:clamp(20px,4vw,36px);max-height:90svh;overflow:auto;margin:auto}
+dialog::backdrop{background:rgba(9,17,26,.63)}
+dialog p{margin:20px 0;white-space:pre-line;font:17px/1.5 "Segoe UI",sans-serif}
+dialog h2{font-size:clamp(26px,4vw,34px)}
+dialog small{display:block;color:inherit;font-size:15px;max-width:none}
+body dialog button{display:block;margin-top:24px;width:100%;border:0;border-radius:8px;background:var(--ink);color:var(--bg);font:500 17px/1.3 "Segoe UI",sans-serif;padding:12px}
+body dialog button:hover{background:var(--accent);color:var(--btn,white)}
+footer .notice{font:18px/1.5 "Segoe UI",sans-serif;align-self:center;max-width:38ch}
+@media(max-width:560px){header>a.demo{font-size:14px;gap:5px}}
+</style><link rel="icon" href="data:,"></head>
+<body class="museum">
+<header><div class="brand"><svg aria-hidden="true" viewBox="0 0 34 34" stroke="currentColor" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12H30V31H2ZM7 12V6M16 12V6M25 12V6M10 26L22 17M10 20L14 17M18 26L22 23"/><path d="M7 6V3M16 6V3M25 6V3" stroke-width="5"/></svg>Спичечная этикетка</div><nav><a href="#choice">Коллекция</a><a href="#info">Площадкам</a></nav><a class="demo" href="#contact">Демо сайта</a></header>
+<main><div class="scene"><div class="intro"><h1>Музей спичечной<br>этикетки</h1><p>Больше 415 000 этикеток за полвека. На площади в несколько квадратных сантиметров помещаются и старт ракеты, и финиш забега.</p></div><div id="art" data-state="0"><svg viewBox="0 0 840 760" role="img" aria-label="Приоткрытый спичечный коробок с авторской этикеткой" xmlns="http://www.w3.org/2000/svg">
+<defs><filter id="shadow" x="-60%" y="-60%" width="220%" height="230%"><feDropShadow dx="16" dy="30" stdDeviation="17" flood-color="#201521" flood-opacity=".28"/></filter><pattern id="grid" width="10" height="10" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="3" fill="#9c6842"/></pattern><clipPath id="frame"><path d="M16 16H424V366H16Z"/></clipPath></defs>
+<g transform="translate(68 232) rotate(-13)" filter="url(#shadow)">
+<path d="M10 8L10 386L62 443H599L594 31Z" fill="#ac8961"/>
+<path d="M313 0H596V385H313Z" fill="#ebcb97"/><path d="M313 11H582V374H313Z" fill="#543e2a"/>
+<g transform="translate(520 26) rotate(0)"><path d="M-279 -8H0V8H-279Z" fill="#e4b575"/><path d="M-270 -7H0" stroke="#ffe0a6" stroke-width="4"/><ellipse rx="23" ry="11" fill="#792d19"/><ellipse cy="-4" rx="14" ry="3" fill="#b7512f"/></g><g transform="translate(545.723314412208 51) rotate(0.5644800322394689)"><path d="M-279 -8H0V8H-279Z" fill="#e4b575"/><path d="M-270 -7H0" stroke="#ffe0a6" stroke-width="4"/><ellipse rx="23" ry="11" fill="#792d19"/><ellipse cy="-4" rx="14" ry="3" fill="#b7512f"/></g><g transform="translate(512.5145137667083 76) rotate(-1.1176619927957034)"><path d="M-279 -8H0V8H-279Z" fill="#e4b575"/><path d="M-270 -7H0" stroke="#ffe0a6" stroke-width="4"/><ellipse rx="23" ry="11" fill="#792d19"/><ellipse cy="-4" rx="14" ry="3" fill="#b7512f"/></g><g transform="translate(496.45496258782777 101) rotate(1.6484739409670264)"><path d="M-279 -8H0V8H-279Z" fill="#e4b575"/><path d="M-270 -7H0" stroke="#ffe0a6" stroke-width="4"/><ellipse rx="23" ry="11" fill="#792d19"/><ellipse cy="-4" rx="14" ry="3" fill="#b7512f"/></g><g transform="translate(534.337093712284 126) rotate(-2.1462916720017398)"><path d="M-279 -8H0V8H-279Z" fill="#e4b575"/><path d="M-270 -7H0" stroke="#ffe0a6" stroke-width="4"/><ellipse rx="23" ry="11" fill="#792d19"/><ellipse cy="-4" rx="14" ry="3" fill="#b7512f"/></g><g transform="translate(539.3729421724631 151) rotate(2.6011513606284673)"><path d="M-279 -8H0V8H-279Z" fill="#e4b575"/><path d="M-270 -7H0" stroke="#ffe0a6" stroke-width="4"/><ellipse rx="23" ry="11" fill="#792d19"/><ellipse cy="-4" rx="14" ry="3" fill="#b7512f"/></g><g transform="translate(500.02537880558464 176) rotate(-3.0039489870867047)"><path d="M-279 -8H0V8H-279Z" fill="#e4b575"/><path d="M-270 -7H0" stroke="#ffe0a6" stroke-width="4"/><ellipse rx="23" ry="11" fill="#792d19"/><ellipse cy="-4" rx="14" ry="3" fill="#b7512f"/></g><g transform="translate(506.4396739457403 201) rotate(3.3466225541442243)"><path d="M-279 -8H0V8H-279Z" fill="#e4b575"/><path d="M-270 -7H0" stroke="#ffe0a6" stroke-width="4"/><ellipse rx="23" ry="11" fill="#792d19"/><ellipse cy="-4" rx="14" ry="3" fill="#b7512f"/></g><g transform="translate(543.9206769931166 226) rotate(-3.622313448026495)"><path d="M-279 -8H0V8H-279Z" fill="#e4b575"/><path d="M-270 -7H0" stroke="#ffe0a6" stroke-width="4"/><ellipse rx="23" ry="11" fill="#792d19"/><ellipse cy="-4" rx="14" ry="3" fill="#b7512f"/></g><g transform="translate(526.5994074318129 251) rotate(3.825503713618012)"><path d="M-279 -8H0V8H-279Z" fill="#e4b575"/><path d="M-270 -7H0" stroke="#ffe0a6" stroke-width="4"/><ellipse rx="23" ry="11" fill="#792d19"/><ellipse cy="-4" rx="14" ry="3" fill="#b7512f"/></g><g transform="translate(494.15889499799226 276) rotate(-3.9521264963714473)"><path d="M-279 -8H0V8H-279Z" fill="#e4b575"/><path d="M-270 -7H0" stroke="#ffe0a6" stroke-width="4"/><ellipse rx="23" ry="11" fill="#792d19"/><ellipse cy="-4" rx="14" ry="3" fill="#b7512f"/></g><g transform="translate(520.9203558710752 301) rotate(3.9996474404290687)"><path d="M-279 -8H0V8H-279Z" fill="#e4b575"/><path d="M-270 -7H0" stroke="#ffe0a6" stroke-width="4"/><ellipse rx="23" ry="11" fill="#792d19"/><ellipse cy="-4" rx="14" ry="3" fill="#b7512f"/></g><g transform="translate(545.573281381293 326) rotate(-3.967115413772463)"><path d="M-279 -8H0V8H-279Z" fill="#e4b575"/><path d="M-270 -7H0" stroke="#ffe0a6" stroke-width="4"/><ellipse rx="23" ry="11" fill="#792d19"/><ellipse cy="-4" rx="14" ry="3" fill="#b7512f"/></g><g transform="translate(511.6378175177742 351) rotate(3.855181545136351)"><path d="M-279 -8H0V8H-279Z" fill="#e4b575"/><path d="M-270 -7H0" stroke="#ffe0a6" stroke-width="4"/><ellipse rx="23" ry="11" fill="#792d19"/><ellipse cy="-4" rx="14" ry="3" fill="#b7512f"/></g>
+<path d="M0 375H445L491 450H46L0 392Z" fill="#d4ae7c"/><path d="M18 399H435L467 440H50Z" fill="#472e27"/><path d="M18 399H435L467 440H50Z" fill="url(#grid)"/>
+<path d="M0 0H440V386H0Z" fill="#f3d9a8"/><g clip-path="url(#frame)">
+<g class="v v0"><path fill="#16354b" d="M0 0H440V390H0Z"/><circle cx="320" cy="108" r="116" fill="#d64326" opacity="1"/>
+<circle cx="29" cy="51" r="4" fill="#fff0c9" opacity="1"/><circle cx="86" cy="153" r="1.8" fill="#fff0c9" opacity="1"/><circle cx="143" cy="255" r="1.8" fill="#fff0c9" opacity="1"/><circle cx="200" cy="47" r="1.8" fill="#fff0c9" opacity="1"/><circle cx="257" cy="149" r="4" fill="#fff0c9" opacity="1"/><circle cx="314" cy="251" r="1.8" fill="#fff0c9" opacity="1"/><circle cx="371" cy="43" r="1.8" fill="#fff0c9" opacity="1"/><circle cx="21" cy="145" r="1.8" fill="#fff0c9" opacity="1"/><circle cx="78" cy="247" r="4" fill="#fff0c9" opacity="1"/><circle cx="135" cy="39" r="1.8" fill="#fff0c9" opacity="1"/><circle cx="192" cy="141" r="1.8" fill="#fff0c9" opacity="1"/><circle cx="249" cy="243" r="1.8" fill="#fff0c9" opacity="1"/><circle cx="306" cy="35" r="4" fill="#fff0c9" opacity="1"/><circle cx="363" cy="137" r="1.8" fill="#fff0c9" opacity="1"/><circle cx="13" cy="239" r="1.8" fill="#fff0c9" opacity="1"/><circle cx="70" cy="31" r="1.8" fill="#fff0c9" opacity="1"/><circle cx="127" cy="133" r="4" fill="#fff0c9" opacity="1"/><circle cx="184" cy="235" r="1.8" fill="#fff0c9" opacity="1"/><circle cx="241" cy="27" r="1.8" fill="#fff0c9" opacity="1"/><circle cx="298" cy="129" r="1.8" fill="#fff0c9" opacity="1"/><circle cx="355" cy="231" r="4" fill="#fff0c9" opacity="1"/><circle cx="5" cy="23" r="1.8" fill="#fff0c9" opacity="1"/><circle cx="62" cy="125" r="1.8" fill="#fff0c9" opacity="1"/><circle cx="119" cy="227" r="1.8" fill="#fff0c9" opacity="1"/><circle cx="176" cy="19" r="4" fill="#fff0c9" opacity="1"/><circle cx="233" cy="121" r="1.8" fill="#fff0c9" opacity="1"/><circle cx="290" cy="223" r="1.8" fill="#fff0c9" opacity="1"/><circle cx="347" cy="15" r="1.8" fill="#fff0c9" opacity="1"/><circle cx="404" cy="117" r="4" fill="#fff0c9" opacity="1"/><circle cx="54" cy="219" r="1.8" fill="#fff0c9" opacity="1"/><circle cx="111" cy="11" r="1.8" fill="#fff0c9" opacity="1"/><circle cx="168" cy="113" r="1.8" fill="#fff0c9" opacity="1"/><path d="M-24 130 Q155 298 465 49Q163 310 -24 142" fill="#fff0c9"/>
+<g transform="translate(225 170) rotate(37)"><path d="M0 -155Q-57 -79 -25 44H25Q57 -79 0 -155" fill="#fff0c9"/><path d="M0 -155Q-23 -120 -24 -102H24Q22 -125 0 -155M-31 -28L-64 70L-16 34M30 -28L64 70L16 34M-19 53L0 188L20 53" fill="#d64326"/><circle cx="0" cy="-54" r="19" fill="#16354b" opacity="1"/><circle cx="0" cy="-54" r="11" fill="#93b7b3" opacity="1"/><path fill="#fff0c9" d="M-43 50L-42 180L-36 45M32 44L42 168L41 49M-6 55L0 141L6 55"/></g><text x="220" y="350" fill="#fff0c9" text-anchor="middle" font-family="Bahnschrift,Arial" font-size="46" font-weight="600" letter-spacing="3">КОСМОС</text></g>
+<g class="v v1"><path fill="#237587" d="M0 0H440V390H0Z"/><circle cx="270" cy="150" r="129" fill="#ebac49" opacity="1"/><path d="M-10 267L222 179L-10 275M-10 291L197 206L-10 303" fill="#fff0c9"/><g transform="translate(229 165) rotate(-26)"><path d="M-137 -4L-154 -71L-127 -66L-83 -17L148 -12Q214 0 151 12L-96 15Z" fill="#fff0c9"/><path d="M-7 0L-103 -124H-60L66 0L-58 126H-98Z" fill="#d64326"/><path d="M-159 1H158" stroke="#16354b" stroke-width="7"/></g><text x="220" y="350" fill="#fff0c9" text-anchor="middle" font-family="Bahnschrift,Arial" font-size="46" font-weight="600" letter-spacing="3">АВИАЦИЯ</text></g>
+<g class="v v2"><path fill="#d64326" d="M0 0H440V390H0Z"/><path d="M0 213L444 56" stroke="#fca346" stroke-width="6"/><path d="M0 226L444 69" stroke="#fca346" stroke-width="6"/><path d="M0 239L444 82" stroke="#fca346" stroke-width="6"/><path d="M0 252L444 95" stroke="#fca346" stroke-width="6"/><path d="M0 265L444 108" stroke="#fca346" stroke-width="6"/><path d="M0 278L444 121" stroke="#fca346" stroke-width="6"/><circle cx="224" cy="154" r="133" fill="#fff0c9" opacity="1"/><g fill="none" stroke="#16354b" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"><path d="M128 144L177 96L237 114L280 160L337 116M236 115L183 182L143 234L63 211M182 182L270 189L296 266"/></g><circle cx="270" cy="75" r="25" fill="#16354b" opacity="1"/><text x="220" y="350" fill="#fff0c9" text-anchor="middle" font-family="Bahnschrift,Arial" font-size="46" font-weight="600" letter-spacing="3">СПОРТ</text></g>
+</g></g></svg></div><section id="choice" aria-label="Коллекция"><div class="tabs"><button data-pick="0" aria-pressed="true">Космос</button><button data-pick="1" aria-pressed="false">Авиация</button><button data-pick="2" aria-pressed="false">Спорт</button></div>
+<div id="result" aria-live="polite"><h2><span id="name">Космос</span><span id="price"></span></h2><p id="copy">Ракеты и спутники на коробках рассказывают, как космическая гонка вошла в повседневную жизнь.</p></div><div class="act"><a id="request" href="#sample" role="button" aria-haspopup="dialog">Обсудить выставку</a><small>Показать пример письма</small></div></section></div>
+<aside>Иллюстрации для демо, по мотивам коллекции.</aside>
+<section class="info" id="info"><h2>Выставка на вашей площадке</h2><div><details><summary>Как выбрать тему?</summary><p>Помимо космоса, авиации и спорта в собрании есть серии о городах и истории страны. Расскажите, чему посвящено ваше событие.</p></details><details><summary>Что указать в письме?</summary><p>Напишите, в каком городе и на какой площадке планируется выставка. Укажите даты и расскажите, кто ваши посетители.</p></details><details><summary>Где увидеть оригиналы?</summary><p>Уточните у музея место и даты ближайшей выставки. Экспозиции проходят на разных площадках.</p></details></div></section></main>
+<footer id="contact"><div><h2>Музей спичечной этикетки</h2><p>Москва</p></div><div class="notice">Неофициальный макет сайта. В демоверсии можно посмотреть пример обращения без отправки.</div>
+<small>Демонстрационная версия. Выставки согласуются с музеем. Сайт не отправляет заявки.</small></footer>
+<dialog id="sample" aria-labelledby="sample-title"><h2 id="sample-title">Пример обращения</h2><p id="message"></p><small>Это демоверсия. Сообщение не отправлено, запись не оформлена.</small><button type="button" autofocus>Вернуться к выбору</button></dialog><script>const items=[["Космос","","Ракеты и спутники на коробках рассказывают, как космическая гонка вошла в повседневную жизнь."],["Авиация","","По силуэтам самолётов можно проследить, как менялась авиация и как художники передавали скорость."],["Спорт","","Олимпийские сюжеты в миниатюре. Несколько линий передают движение бегуна на дистанции."]]
+const by=id=>document.getElementById(id)
+const buttons=[...document.querySelectorAll('[data-pick]')]
+function select(i){
+const [name,price,copy]=items[i]
+buttons.forEach((b,k)=>b.setAttribute('aria-pressed',String(i===k)))
+by('art').dataset.state=i
+by('name').textContent=name
+by('price').textContent=price
+by('copy').textContent=copy
+by('message').textContent='Здравствуйте!\n\nХотим обсудить выставку на тему «'+name+'». Какие условия участия?'
+}
+buttons.forEach((b,i)=>b.addEventListener('click',()=>select(i)))
+select(0)
+const popup=document.getElementById('sample')
+const trigger=document.querySelector('#ask,#request')
+trigger.addEventListener('click',event=>{event.preventDefault();popup.showModal()})
+trigger.addEventListener('keydown',event=>{if(event.key===' '){event.preventDefault();trigger.click()}})
+popup.querySelector('button').addEventListener('click',()=>popup.close())
+popup.addEventListener('click',event=>{if(event.target===popup){
+const r=popup.getBoundingClientRect()
+if(event.clientX<r.left||event.clientX>r.right||event.clientY<r.top||event.clientY>r.bottom)popup.close()
+}})
+</script></body></html>
